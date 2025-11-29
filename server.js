@@ -27,3 +27,7 @@ app.post("/webhook", async (req, res) => {
 });
 
 app.listen(3000, () => console.log("BOT RUNNING"));
+app.post("/webhook", async (req, res) => {
+  console.log("Incoming webhook:", req.body);
+  res.sendStatus(200);
+});
